@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Universe</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+<div class="loading-screen" id="loadingScreen">
+  <div class="loading-content">
+    <div class="loading-mascot">
+      <div class="mascot-body">
+        <div class="mascot-ear left"></div>
+        <div class="mascot-ear right"></div>
+        <div class="mascot-face">
+          <div class="mascot-eye left"></div>
+          <div class="mascot-eye right"></div>
+          <div class="mascot-mouth"></div>
+          <div class="mascot-blush left"></div>
+          <div class="mascot-blush right"></div>
+        </div>
+      </div>
+      <div class="mascot-bow">🎀</div>
+    </div>
+
+    <p class="loading-text">building our little universe...</p>
+
+    <div class="loading-bar-container">
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loadingFill"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <main class="dashboard-main"><section class="date-invite">
+    <div class="holo-ticket">
+    <h1 class="hero-title"><span class="title-line line-2">date time ♡</span></h1>
+    <div class="countdown">Friday 8:00 PM</div>
+    <p class="hero-subtitle">discord movie night energy</p>
+    <a class="btn" href="https://discord.gg/your-link" target="_blank">Enter Discord</a>
+    </div></section></main>
+<script>
+const loadingFill = document.getElementById('loadingFill');
+const loadingScreen = document.getElementById('loadingScreen');
+
+let progress = 0;
+
+const interval = setInterval(() => {
+  progress += 4;
+  loadingFill.style.width = progress + '%';
+
+  if(progress >= 100){
+    clearInterval(interval);
+
+    setTimeout(() => {
+      loadingScreen.classList.add('hidden');
+    }, 400);
+  }
+}, 60);
+</script>
+</body></html>

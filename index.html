@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Universe</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<div class="blur-orb orb-1"></div>
+<div class="blur-orb orb-2"></div>
+<div class="blur-orb orb-3"></div>
+
+<div class="bg-doodles">
+  <span class="doodle" style="top:10%;left:8%;">♡</span>
+  <span class="doodle" style="top:20%;right:12%;">✦</span>
+  <span class="doodle" style="bottom:15%;left:10%;">☁</span>
+  <span class="doodle" style="bottom:10%;right:15%;">☆</span>
+</div>
+
+
+<div class="loading-screen" id="loadingScreen">
+  <div class="loading-content">
+    <div class="loading-mascot">
+      <div class="mascot-body">
+        <div class="mascot-ear left"></div>
+        <div class="mascot-ear right"></div>
+        <div class="mascot-face">
+          <div class="mascot-eye left"></div>
+          <div class="mascot-eye right"></div>
+          <div class="mascot-mouth"></div>
+          <div class="mascot-blush left"></div>
+          <div class="mascot-blush right"></div>
+        </div>
+      </div>
+      <div class="mascot-bow">🎀</div>
+    </div>
+
+    <p class="loading-text">building our little universe...</p>
+
+    <div class="loading-bar-container">
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loadingFill"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<main class="dashboard-main">
+
+<section class="hero-section">
+<div class="hero-badge">
+<span class="badge-star">✦</span>
+1 YEAR THROUGH
+<span class="badge-star">✦</span>
+</div>
+
+<h1 class="hero-title">
+<span class="title-line line-1">our little</span>
+<span class="title-line line-2">love diary</span>
+<span class="title-doodle">♡</span>
+</h1>
+
+<p class="hero-subtitle">
+somewhere between late night calls and stupid jokes,
+you became my favorite person alive.
+</p>
+
+<div class="hero-ribbon">
+made with too much love
+</div>
+</section>
+
+<section class="dashboard-grid">
+
+<a href="album.html" class="dash-card">
+<div class="card-tape"></div>
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">📸</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">Our Album</h2>
+<p class="card-desc">Every memory frozen forever.</p>
+</div>
+</a>
+
+<a href="words.html" class="dash-card">
+<div class="card-tape tape-2"></div>
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">🎧</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">My Words For You</h2>
+<p class="card-desc">your little audio museum.</p>
+</div>
+</a>
+
+<a href="datetime.html" class="dash-card">
+<div class="card-tape tape-3"></div>
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">🎟</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">Date Time</h2>
+<p class="card-desc">luxury invitation energy.</p>
+</div>
+</a>
+
+<a href="compliments.html" class="dash-card">
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">🫙</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">Compliment Jar</h2>
+<p class="card-desc">tap for affection damage.</p>
+</div>
+</a>
+
+<a href="letters.html" class="dash-card">
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">💌</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">Time Capsule</h2>
+<p class="card-desc">letters for future moments.</p>
+</div>
+</a>
+
+<a href="photobooth.html" class="dash-card">
+<div class="card-inner">
+<div class="card-icon-wrap">
+<div class="card-icon">📷</div>
+<div class="card-icon-glow"></div>
+</div>
+<h2 class="card-title">Matchy Matchy</h2>
+<p class="card-desc">the cutest feature here honestly.</p>
+</div>
+</a>
+
+</section>
+</main>
+
+
+<script>
+const loadingFill = document.getElementById('loadingFill');
+const loadingScreen = document.getElementById('loadingScreen');
+
+let progress = 0;
+
+const interval = setInterval(() => {
+  progress += 4;
+  loadingFill.style.width = progress + '%';
+
+  if(progress >= 100){
+    clearInterval(interval);
+
+    setTimeout(() => {
+      loadingScreen.classList.add('hidden');
+    }, 400);
+  }
+}, 60);
+</script>
+
+
+</body>
+</html>
